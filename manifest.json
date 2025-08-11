@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "iLoveIMG Tab Manager",
+  "version": "1.0",
+  "description": "批量打开和关闭iLoveIMG网页",
+  "permissions": [
+    "tabs"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+} 
